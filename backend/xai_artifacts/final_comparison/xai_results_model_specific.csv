@@ -1,0 +1,25 @@
+Model,Feature Group,XAI Method,Importance,Std,Samples,Interpretation
+SVM,GLCM (Texture),Grouped PFI,0.0,0.0,150,Global grouped feature importance
+SVM,LBP (Local Patterns),Grouped PFI,0.0,0.0,150,Global grouped feature importance
+SVM,HOG (Shape/Edges),Grouped PFI,0.6177777777777778,0.0125707872210942,150,Global grouped feature importance
+Random Forest,GLCM (Texture),Grouped PFI,-0.0022222222222222,0.0031426968052735,150,Global grouped feature importance
+Random Forest,LBP (Local Patterns),Grouped PFI,0.011111111111111,0.0031426968052735,150,Global grouped feature importance
+Random Forest,HOG (Shape/Edges),Grouped PFI,0.5377777777777777,0.0386181048821839,150,Global grouped feature importance
+KNN,GLCM (Texture),Grouped PFI,-0.0044444444444444,0.0031426968052735,150,Global grouped feature importance
+KNN,LBP (Local Patterns),Grouped PFI,-3.7007434154171876e-17,0.0054433105395181,150,Global grouped feature importance
+KNN,HOG (Shape/Edges),Grouped PFI,0.5111111111111111,0.0469304712932063,150,Global grouped feature importance
+Random Forest,GLCM (Texture),Full-feature SHAP,0.01252177137372,,30,Global mean absolute SHAP across 30 explained samples
+Random Forest,LBP (Local Patterns),Full-feature SHAP,0.0341303199230022,,30,Global mean absolute SHAP across 30 explained samples
+Random Forest,HOG (Shape/Edges),Full-feature SHAP,0.797182119609744,,30,Global mean absolute SHAP across 30 explained samples
+SVM,GLCM (Texture),Approximate selected-feature SHAP,0.0003390511700274,,5,Approximate KernelSHAP on selected features; not full-feature SHAP
+SVM,LBP (Local Patterns),Approximate selected-feature SHAP,0.0011581277769318,,5,Approximate KernelSHAP on selected features; not full-feature SHAP
+SVM,HOG (Shape/Edges),Approximate selected-feature SHAP,0.000523880265218,,5,Approximate KernelSHAP on selected features; not full-feature SHAP
+KNN,GLCM (Texture),LIME,0.0,0.0,2,Mean absolute local explanation weight across two samples
+KNN,HOG (Shape/Edges),LIME,0.22794750396954033,0.029880672559485046,2,Mean absolute local explanation weight across two samples
+KNN,LBP (Local Patterns),LIME,0.0207237847391946,0.02930785744186958,2,Mean absolute local explanation weight across two samples
+Random Forest,GLCM (Texture),LIME,0.0,0.0,2,Mean absolute local explanation weight across two samples
+Random Forest,HOG (Shape/Edges),LIME,0.1745348947058308,0.02899027086627151,2,Mean absolute local explanation weight across two samples
+Random Forest,LBP (Local Patterns),LIME,0.0,0.0,2,Mean absolute local explanation weight across two samples
+SVM,GLCM (Texture),LIME,0.0,0.0,2,Mean absolute local explanation weight across two samples
+SVM,HOG (Shape/Edges),LIME,0.10378981891275285,0.04527189640337248,2,Mean absolute local explanation weight across two samples
+SVM,LBP (Local Patterns),LIME,0.0,0.0,2,Mean absolute local explanation weight across two samples

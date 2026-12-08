@@ -1,0 +1,15 @@
+XAI COMPARISON - NOTES
+
+1. PFI: Grouped permutation importance measures the decrease in model accuracy after permuting each feature group. Negative values can occur due to sampling variability.
+
+2. Random Forest SHAP: Full-feature TreeSHAP results are available and are summarized using total mean absolute SHAP values.
+
+3. SVM SHAP: This is an approximate selected-feature KernelSHAP analysis using a limited subset of features. It must not be interpreted as full-feature SHAP.
+
+4. KNN SHAP: Excluded from interpretation because the approximation failed to reproduce the model's original predictions.
+
+5. LIME: Results are averaged across two explained samples per model. These are illustrative local explanations, not global feature importance estimates.
+
+6. The numerical scales of PFI, SHAP and LIME differ. Their raw values must not be directly compared across methods.
+
+7. These explanations describe model behavior on the selected dataset; they do not establish clinical validity or diagnostic reliability.

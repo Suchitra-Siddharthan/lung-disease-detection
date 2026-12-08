@@ -1,0 +1,19 @@
+Model,Sample,Feature Group,Total Absolute LIME Weight
+SVM,3,GLCM (Texture),0.0
+SVM,3,LBP (Local Patterns),0.0
+SVM,3,HOG (Shape/Edges),0.07177775396875337
+SVM,2,GLCM (Texture),0.0
+SVM,2,LBP (Local Patterns),0.0
+SVM,2,HOG (Shape/Edges),0.13580188385675246
+Random Forest,3,GLCM (Texture),0.0
+Random Forest,3,LBP (Local Patterns),0.0
+Random Forest,3,HOG (Shape/Edges),0.19503411182380623
+Random Forest,2,GLCM (Texture),0.0
+Random Forest,2,LBP (Local Patterns),0.0
+Random Forest,2,HOG (Shape/Edges),0.1540356775878554
+KNN,3,GLCM (Texture),0.0
+KNN,3,LBP (Local Patterns),0.04144756947838928
+KNN,3,HOG (Shape/Edges),0.20681867777631374
+KNN,2,GLCM (Texture),0.0
+KNN,2,LBP (Local Patterns),0.0
+KNN,2,HOG (Shape/Edges),0.24907633016276706
