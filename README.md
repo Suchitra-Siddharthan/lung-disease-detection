@@ -119,10 +119,3 @@ Prediction requests use multipart form data:
 | `model` | `svm`, `rf`, `knn`, or `all` |
 
 The frontend connects to the backend at `http://localhost:5000`.
-
-## Troubleshooting
-
-- **Backend reports models unavailable:** Confirm that all required `.pkl` files are present in the project’s `model/` directory.
-- **Frontend cannot connect:** Check that Flask is running at `http://localhost:5000`.
-- **Prediction context expired:** Run the prediction again before generating explanations. Saved prediction contexts expire after 30 minutes.
-- **Dependency installation fails:** Confirm that the installed Python and Node.js versions meet the requirements above.
